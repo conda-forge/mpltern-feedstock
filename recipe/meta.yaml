@@ -1,13 +1,13 @@
 {% set name = "mpltern" %}
-{% set version = "1.0.5" %}
-{% set sha256 = "86f60a883d64d0de0e9af044fb4f7b7d5d1025fdef54e631c1c2691c60f4b2f6" %}
+{% set version = "1.1.0" %}
+{% set sha256 = "9233cba47ec7931796d6d466e801a483bb8d33ad5cdae79a047d40e95697083a" %}
 
 package:
   name: {{ name|lower }}
   version: {{ version }}
 
 source:
-  url: https://pypi.org/packages/source/{{ name[0] }}/{{ name }}/{{ name }}-{{ version }}.tar.gz
+  url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/{{ name }}-{{ version }}.tar.gz
   sha256: {{ sha256 }}
 
 build:
